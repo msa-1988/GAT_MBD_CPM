@@ -1,0 +1,216 @@
+
+=================================================
+Generation Timestamp : 2026-02-28 12:17:16.050912
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 2
+Scenario Name      : scenario_v1.8_p12.0_seed42
+veh_period         : 1.8
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 3
+Scenario Name      : scenario_v0.9_p12.0_seed42
+veh_period         : 0.9
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-02-28 12:18:41.952417
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 2
+Scenario Name      : scenario_v3.5_p6.0_seed42
+veh_period         : 3.5
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 3
+Scenario Name      : scenario_v1.8_p12.0_seed42
+veh_period         : 1.8
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 4
+Scenario Name      : scenario_v1.8_p6.0_seed42
+veh_period         : 1.8
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 5
+Scenario Name      : scenario_v0.9_p12.0_seed42
+veh_period         : 0.9
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 6
+Scenario Name      : scenario_v0.9_p6.0_seed42
+veh_period         : 0.9
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-02-28 12:25:05.718877
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 2
+Scenario Name      : scenario_v3.5_p6.0_seed42
+veh_period         : 3.5
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 3
+Scenario Name      : scenario_v1.8_p12.0_seed42
+veh_period         : 1.8
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 4
+Scenario Name      : scenario_v1.8_p6.0_seed42
+veh_period         : 1.8
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 5
+Scenario Name      : scenario_v0.9_p12.0_seed42
+veh_period         : 0.9
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 6
+Scenario Name      : scenario_v0.9_p6.0_seed42
+veh_period         : 0.9
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-02-28 12:26:30.460078
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 2
+Scenario Name      : scenario_v3.5_p6.0_seed42
+veh_period         : 3.5
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 3
+Scenario Name      : scenario_v1.8_p12.0_seed42
+veh_period         : 1.8
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 4
+Scenario Name      : scenario_v1.8_p6.0_seed42
+veh_period         : 1.8
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 5
+Scenario Name      : scenario_v0.9_p12.0_seed42
+veh_period         : 0.9
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 6
+Scenario Name      : scenario_v0.9_p6.0_seed42
+veh_period         : 0.9
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-03-01 02:28:23.819630
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-03-01 02:46:41.589345
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+
+=================================================
+Generation Timestamp : 2026-03-01 02:54:38.157368
+Global Seed          : 42
+=================================================
+
+Scenario ID        : 1
+Scenario Name      : scenario_v3.5_p12.0_seed42
+veh_period         : 3.5
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 2
+Scenario Name      : scenario_v3.5_p6.0_seed42
+veh_period         : 3.5
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 3
+Scenario Name      : scenario_v1.8_p12.0_seed42
+veh_period         : 1.8
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 4
+Scenario Name      : scenario_v1.8_p6.0_seed42
+veh_period         : 1.8
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 5
+Scenario Name      : scenario_v0.9_p12.0_seed42
+veh_period         : 0.9
+ped_period         : 12.0
+seed               : 42
+-------------------------------------------------
+Scenario ID        : 6
+Scenario Name      : scenario_v0.9_p6.0_seed42
+veh_period         : 0.9
+ped_period         : 6.0
+seed               : 42
+-------------------------------------------------

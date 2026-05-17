@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-05-31 11:24:16.036305 by generateParkingAreas.py v1_14_1+1263-24bec7ab516
+<configuration>
+    <net-file value="osm.net.xml"/>
+    <output-file value="parking.xml"/>
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <parkingArea id="pa-1243197243#1" lane="-1243197243#1_1" roadsideCapacity="8" length="5"/>
+    <parkingArea id="pa-1243197243#3" lane="-1243197243#3_1" roadsideCapacity="5" length="5"/>
+    <parkingArea id="pa-1243197243#4" lane="-1243197243#4_0" roadsideCapacity="10" length="5"/>
+    <parkingArea id="pa-1243197243#5" lane="-1243197243#5_0" roadsideCapacity="3" length="5"/>
+    <parkingArea id="pa-1243197243#7" lane="-1243197243#7_0" roadsideCapacity="6" length="5"/>
+    <parkingArea id="pa-1243197243#8" lane="-1243197243#8_1" roadsideCapacity="5" length="5"/>
+    <parkingArea id="pa-1243197244#0" lane="-1243197244#0_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197244#1" lane="-1243197244#1_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197244#2" lane="-1243197244#2_0" roadsideCapacity="2" length="5"/>
+    <parkingArea id="pa-1243197245" lane="-1243197245_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197246" lane="-1243197246_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197247" lane="-1243197247_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197249#1" lane="-1243197249#1_0" roadsideCapacity="3" length="5"/>
+    <parkingArea id="pa-1243197249#2" lane="-1243197249#2_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-1243197250#0" lane="-1243197250#0_0" roadsideCapacity="4" length="5"/>
+    <parkingArea id="pa-E0" lane="-E0_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa-E2" lane="-E2_1" roadsideCapacity="6" length="5"/>
+    <parkingArea id="pa1243197243#1" lane="1243197243#1_1" roadsideCapacity="8" length="5"/>
+    <parkingArea id="pa1243197243#3" lane="1243197243#3_1" roadsideCapacity="5" length="5"/>
+    <parkingArea id="pa1243197243#4" lane="1243197243#4_0" roadsideCapacity="12" length="5"/>
+    <parkingArea id="pa1243197243#5" lane="1243197243#5_0" roadsideCapacity="3" length="5"/>
+    <parkingArea id="pa1243197243#7" lane="1243197243#7_0" roadsideCapacity="7" length="5"/>
+    <parkingArea id="pa1243197243#8" lane="1243197243#8_1" roadsideCapacity="6" length="5"/>
+    <parkingArea id="pa1243197244#2" lane="1243197244#2_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa1243197245" lane="1243197245_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa1243197246" lane="1243197246_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa1243197247" lane="1243197247_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa1243197249#1" lane="1243197249#1_0" roadsideCapacity="3" length="5"/>
+    <parkingArea id="pa1243197249#2" lane="1243197249#2_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="pa1243197250#0" lane="1243197250#0_0" roadsideCapacity="4" length="5"/>
+    <parkingArea id="paE0" lane="E0_0" roadsideCapacity="1" length="5"/>
+    <parkingArea id="paE2" lane="E2_1" roadsideCapacity="6" length="5"/>
+</additional>

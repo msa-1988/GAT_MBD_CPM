@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!-- auto-generated -->
+<launch>
+    <copy file="osm.net.xml"/>
+    <copy file="route5.rou.xml"/>
+    <copy file="pedestrian5.rou.xml"/>
+    <copy file="osm_bbox.osm.xml"/>
+    <copy file="osm.poly.xml"/>
+    <copy file="parking2.xml"/>
+    <copy file="osm.polycfg"/>
+    <copy file="osm.view.xml"/>
+    <copy file="osm5.sumocfg" type="config"/>
+</launch>

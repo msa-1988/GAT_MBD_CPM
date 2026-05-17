@@ -1,0 +1,9 @@
+Scenario used to generate the CPM spoofing dataset for the ITSC 2026 release.
+
+Quick start:
+1. Export `SUMO_HOME` and source your OMNeT++ environment.
+2. From the repository root, run `python3 createRoutesSumocgsLaunchd.py --veh_period 3.5 1.8 0.9 --ped_period 12 6`.
+3. Start `../../bin/veins_launchd -vv`.
+4. Open `omnetpp.ini` in the OMNeT++ IDE and run configuration `General`.
+
+By default, regenerated CSV output is written to `../../data/generated_dataset.csv`.
