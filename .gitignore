@@ -11,6 +11,8 @@ doc/neddoc
 /bin/veins_run
 
 /out
+__pycache__/
+*.pyc
 
 examples/**/results
 examples/**/.tkenvrc
