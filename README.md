@@ -12,6 +12,40 @@ The package supports two workflows:
 1. Reproduce the detector results from the released CSV dataset.
 2. Regenerate a fresh dataset from simulation and rerun the detector pipeline on that CSV.
 
+## At a Glance
+
+- `120,947` released object-level samples
+- `24` simulation runs, including `8` attack runs used for LOARO testing
+- `29,909` CPM graphs with at least two perceived objects for graph-model evaluation
+- `1.87%` spoof prevalence, motivating `PR-AUC` as the primary ranking metric
+- strongest released graph result: `GAT PR-AUC 0.9401 ± 0.0560`
+
+## Visual Overview
+
+### Scenario setup
+
+The release includes the Veins / SUMO urban scenario and representative simulation frames used to generate the CPM spoofing dataset.
+
+![Scenario overview](screenshots/scenario-overview.png)
+
+### Dataset and protocol
+
+The released CSV is strongly imbalanced and is evaluated under a strict Leave-One-Attack-Run-Out protocol to reduce scenario leakage and over-optimistic generalization claims.
+
+![Dataset and protocol overview](screenshots/dataset-protocol-overview.png)
+
+### Reference model comparison
+
+The released notebook compares tuned classical baselines against graph models. The proposed GAT delivers the strongest PR-AUC on the published release.
+
+![Model comparison](screenshots/model-comparison.png)
+
+### Reproducibility workflows
+
+The package supports both fast result recovery from the bundled CSV and full regeneration from the simulation stack.
+
+![Release workflows](screenshots/release-workflows.png)
+
 ## Release Scope
 
 This release follows the earlier graph implementation used in the manuscript. In that implementation:
@@ -92,6 +126,16 @@ Using the bundled dataset and the released notebook, the expected aggregate resu
 - Graph GAT: `ROC-AUC 0.9815 ± 0.0171`, `PR-AUC 0.9401 ± 0.0560`
 
 Small variations can occur across software stacks and hardware.
+
+## Generate README Visuals
+
+The public visuals used above can be regenerated from the released assets and CSV dataset:
+
+```bash
+python3 scripts/generate_readme_visuals.py
+```
+
+This writes PNG files to `screenshots/`.
 
 ## Regenerate the Dataset
 
