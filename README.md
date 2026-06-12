@@ -1,6 +1,6 @@
 # GAT-MBD-CPM Public Release
 
-This folder is the publish-ready reproducibility package for the ITSC 2026 CPM spoofing study. It contains:
+This folder is the published reproducibility package for the ITSC 2026 CPM spoofing study. It contains:
 
 - the Veins/SUMO scenario and source code used to generate the dataset
 - the released CPM dataset at `data/dataset_itsc2026.csv`
